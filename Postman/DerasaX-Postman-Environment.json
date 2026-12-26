@@ -1,0 +1,117 @@
+﻿{
+    "id":  "c3f5a8b1-0d4e-4f7c-9a62-derasaxapi002",
+    "name":  "DerasaX API - QA Test Environment",
+    "_postman_variable_scope":  "environment",
+    "_postman_exported_at":  "2026-12-18T16:40:23Z",
+    "values":  [
+                   {
+                       "key":  "baseUrl",
+                       "type":  "default",
+                       "value":  "http://derasax.runasp.net",
+                       "enabled":  true
+                   },
+                   {
+                       "key":  "accessToken",
+                       "type":  "default",
+                       "value":  "",
+                       "enabled":  true
+                   },
+                   {
+                       "key":  "refreshToken",
+                       "type":  "default",
+                       "value":  "",
+                       "enabled":  true
+                   },
+                   {
+                       "key":  "testUser",
+                       "type":  "default",
+                       "value":  "REPLACE_WITH_VALID_USER_ID",
+                       "enabled":  true
+                   },
+                   {
+                       "key":  "testPassword",
+                       "type":  "default",
+                       "value":  "REPLACE_WITH_VALID_PASSWORD",
+                       "enabled":  true
+                   },
+                   {
+                       "key":  "invalidToken",
+                       "type":  "default",
+                       "value":  "invalid.jwt.token",
+                       "enabled":  true
+                   },
+                   {
+                       "key":  "expiredToken",
+                       "type":  "default",
+                       "value":  "REPLACE_WITH_EXPIRED_JWT",
+                       "enabled":  true
+                   },
+                   {
+                       "key":  "testImagePath",
+                       "type":  "default",
+                       "value":  "REPLACE_WITH_LOCAL_IMAGE_PATH",
+                       "enabled":  true
+                   },
+                   {
+                       "key":  "gradeId",
+                       "type":  "default",
+                       "value":  "",
+                       "enabled":  true
+                   },
+                   {
+                       "key":  "subjectId",
+                       "type":  "default",
+                       "value":  "",
+                       "enabled":  true
+                   },
+                   {
+                       "key":  "unitId",
+                       "type":  "default",
+                       "value":  "",
+                       "enabled":  true
+                   },
+                   {
+                       "key":  "lessonId",
+                       "type":  "default",
+                       "value":  "",
+                       "enabled":  true
+                   },
+                   {
+                       "key":  "materialId",
+                       "type":  "default",
+                       "value":  "",
+                       "enabled":  true
+                   },
+                   {
+                       "key":  "quizId",
+                       "type":  "default",
+                       "value":  "",
+                       "enabled":  true
+                   },
+                   {
+                       "key":  "notificationId",
+                       "type":  "default",
+                       "value":  "",
+                       "enabled":  true
+                   },
+                   {
+                       "key":  "uniqueSuffix",
+                       "type":  "default",
+                       "value":  "",
+                       "enabled":  true
+                   },
+                   {
+                       "key":  "testGradeName",
+                       "type":  "default",
+                       "value":  "",
+                       "enabled":  true
+                   },
+                   {
+                       "key":  "testSubjectName",
+                       "type":  "default",
+                       "value":  "",
+                       "enabled":  true
+                   }
+               ],
+    "_postman_exported_using":  "DerasaX collection generator (PowerShell)"
+}
